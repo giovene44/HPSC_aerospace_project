@@ -95,9 +95,9 @@ project_module_a/
   inc/        solver headers (solver, grid, MPI topology, tridiagonal and Schur solvers)
   src/        main program and the Stokes-Brinkman solver
   tests/      unit tests and timing programs for the solvers
-  utils/      plotting and ParaView scripts
+  utils/      plotting scripts (convergence, speed-up) and a ParaView filter
   Input/      input file and boundary data
-  report/     project report and progress slides
+  report/     final report (report_mod_1.pdf and its LaTeX source) and progress slides
   Makefile
   run.sh      scaling study over MPI processes and OpenMP threads
 ```

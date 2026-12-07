@@ -6,6 +6,8 @@ project_module_a/build/
 
 # Results produced by running the solver
 project_module_a/OUTPUT/
+project_module_a/Output/
+*.vtk
 project_module_a/error_vs_N.dat
 project_module_a/error_vs_dt.dat
 project_module_a/log
